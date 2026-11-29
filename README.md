@@ -97,3 +97,5 @@ streamlit run streamlit_app/app.py
 ```
 
 Приложение позволяет получить прогноз для одного автомобиля, обработать таблицу CSV, скачать результаты, изучить данные и коэффициенты модели, а также открыть сохраненные отчеты HTML.
+
+Приложение на Streamlit: https://car-price-regression-xpuzhmbnb6x9c9y92ramkn.streamlit.app/
