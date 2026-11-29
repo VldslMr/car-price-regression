@@ -1,0 +1,14 @@
+model,business_train,business_test
+Ridge + FE + log target,0.3450342465753425,0.358
+Ridge + OHE (tuned),0.2731164383561644,0.301
+Ridge + OHE + Feature Engineering,0.24332191780821918,0.267
+Lasso (tuned),0.21986301369863015,0.256
+ElasticNet (tuned),0.2339041095890411,0.255
+L0 subset (lambda=1e+09),0.22517123287671234,0.25
+L0 subset (lambda=1e+08),0.22174657534246575,0.243
+LinearRegression (numeric),0.21866438356164383,0.239
+Lasso (default),0.21866438356164383,0.239
+LinearRegression (scaled),0.21866438356164383,0.239
+L0 subset (lambda=1e+07),0.22123287671232877,0.239
+L0 subset (lambda=0e+00),0.21866438356164383,0.239
+L0 subset (lambda=1e+10),0.2018835616438356,0.218
